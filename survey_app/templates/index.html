@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company A - Customer Satisfaction Survey</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Company A Sdn. Bhd.</div>
+            <p class="subtitle">Customer Satisfaction Survey (24/7 Service)</p>
+            <div class="nav-links">
+                <a href="/">Survey Form</a> | <a href="/admin">Staff & Support Portal</a>
+            </div>
+        </header>
+
+        {% if success %}
+        <div class="alert alert-success">
+            <strong>Success!</strong> {{ success }}
+        </div>
+        {% endif %}
+
+        {% if error %}
+        <div class="alert alert-danger">
+            <strong>Error!</strong> {{ error }}
+        </div>
+        {% endif %}
+
+        <div class="card">
+            <h2>We Value Your Feedback</h2>
+            <p>Please rate your recent experience with Company A. According to our service policy, only ratings of <strong>Good</strong>, <strong>OK</strong>, or <strong>Poor</strong> are accepted.</p>
+            
+            <form action="/submit" method="POST">
+                <div class="form-group">
+                    <label for="customer_name">Your Name (Optional / Synthetic):</label>
+                    <input type="text" id="customer_name" name="customer_name" placeholder="e.g. John Doe" value="{{ form_data.customer_name if form_data else '' }}">
+                </div>
+
+                <div class="form-group">
+                    <label for="customer_email">Your Email (Optional / Synthetic):</label>
+                    <input type="email" id="customer_email" name="customer_email" placeholder="e.g. user@example.com" value="{{ form_data.customer_email if form_data else '' }}">
+                    <small>Data protected under Malaysia's Personal Data Protection Act (PDPA).</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Satisfaction Rating <span class="required">*</span>:</label>
+                    <div class="radio-options">
+                        <label class="radio-label">
+                            <input type="radio" name="rating" value="Good" required {{ 'checked' if form_data and form_data.rating == 'Good' else '' }}> 
+                            <span class="badge good">Good</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="rating" value="OK" {{ 'checked' if form_data and form_data.rating == 'OK' else '' }}> 
+                            <span class="badge ok">OK</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="rating" value="Poor" {{ 'checked' if form_data and form_data.rating == 'Poor' else '' }}> 
+                            <span class="badge poor">Poor</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Additional Comments:</label>
+                    <textarea id="comments" name="comments" rows="3" placeholder="Share your feedback...">{{ form_data.comments if form_data else '' }}</textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit Survey</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Company A Sdn. Bhd. — SWE309 Cloud Computing Assignment (Group L)</p>
+        </footer>
+    </div>
+</body>
+</html>

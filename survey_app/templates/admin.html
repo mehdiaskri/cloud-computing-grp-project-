@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company A - Staff & Support Desk Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container wide">
+        <header>
+            <div class="logo">Company A Sdn. Bhd. — Internal Portal</div>
+            <p class="subtitle">Staff Review, Support Desk Lookup & Daily Export</p>
+            <div class="nav-links">
+                <a href="/">Survey Form</a> | <a href="/admin">Staff & Support Portal</a>
+            </div>
+        </header>
+
+        <div class="actions-bar">
+            <div class="search-box">
+                <form action="/admin" method="GET">
+                    <input type="text" name="search_id" placeholder="Lookup Response ID (e.g. r001)" value="{{ search_id }}">
+                    <button type="submit" class="btn btn-secondary">Search</button>
+                    {% if search_id %}
+                    <a href="/admin" class="btn btn-outline">Clear Filter</a>
+                    {% endif %}
+                </form>
+            </div>
+            <div class="export-box">
+                <a href="/export" class="btn btn-success">⬇ Export CSV (for XMDrive)</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Survey Responses (Total: {{ responses|length }})</h3>
+            {% if responses %}
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Response ID</th>
+                        <th>Rating</th>
+                        <th>Customer Name</th>
+                        <th>Email</th>
+                        <th>Comments</th>
+                        <th>Submitted At (UTC)</th>
+                        <th>IP Address</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in responses %}
+                    <tr>
+                        <td><strong>{{ r['response_id'] }}</strong></td>
+                        <td>
+                            <span class="badge {{ r['rating']|lower }}">{{ r['rating'] }}</span>
+                        </td>
+                        <td>{{ r['customer_name'] }}</td>
+                        <td>{{ r['customer_email'] }}</td>
+                        <td>{{ r['comments'] }}</td>
+                        <td>{{ r['submitted_at'] }}</td>
+                        <td><code>{{ r['ip_address'] }}</code></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            {% else %}
+            <p class="no-records">No responses found matching your query.</p>
+            {% endif %}
+        </div>
+
+        <footer>
+            <p>Authorized Staff Access Only. PDPA Compliance Active. Retained 3 Years.</p>
+        </footer>
+    </div>
+</body>
+</html>

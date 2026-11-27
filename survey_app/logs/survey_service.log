@@ -1,0 +1,129 @@
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: GET /api/health from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r001, Rating: 'Good', Customer: 'Ahmad Razak'
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: SUCCESSFUL SUBMISSION: Saved r001 with rating 'Good' to SQLite database at 2026-11-26 08:46:58.
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r002, Rating: 'OK', Customer: 'Siti Nurhaliza'
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: SUCCESSFUL SUBMISSION: Saved r002 with rating 'OK' to SQLite database at 2026-11-26 08:46:58.
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r003, Rating: 'Poor', Customer: 'Tan Wei Loon'
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: SUCCESSFUL SUBMISSION: Saved r003 with rating 'Poor' to SQLite database at 2026-11-26 08:46:58.
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r004, Rating: 'Good', Customer: 'Priya Nair'
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: SUCCESSFUL SUBMISSION: Saved r004 with rating 'Good' to SQLite database at 2026-11-26 08:46:58.
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r005, Rating: 'Gd', Customer: 'Hacker / Typpo'
+[2026-11-26 16:46:58] [WARNING] [Thread-20504] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Gd' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Hacker / Typpo'), ('customer_email', 'bad@test.com'), ('rating', 'Gd'), ('comments', 'Abbreviation')])
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r005, Rating: '5', Customer: 'Invalid Input'
+[2026-11-26 16:46:58] [WARNING] [Thread-20504] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating '5' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Invalid Input'), ('customer_email', 'five@test.com'), ('rating', '5'), ('comments', 'Numeric rating')])
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Processing submission - Proposed ID: r005, Rating: 'Excellent', Customer: 'Out of Range'
+[2026-11-26 16:46:58] [WARNING] [Thread-20504] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Excellent' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Out of Range'), ('customer_email', 'best@test.com'), ('rating', 'Excellent'), ('comments', 'Not in schema')])
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: GET /admin from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Support Desk Lookup for Response ID: 'r001' - Found: True
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: Incoming Request: GET /export from IP: 127.0.0.1
+[2026-11-26 16:46:58] [INFO] [Thread-20504] survey_service: CSV Export executed successfully: C:\Users\harba\Downloads\cloud computing grp project\survey_app\exports\survey_export_daily.csv
+[2026-11-26 17:42:39] [INFO] [Thread-10956] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-26 17:42:42] [INFO] [Thread-4960] survey_service: Incoming Request: GET / from IP: 127.0.0.1
+[2026-11-26 17:42:42] [INFO] [Thread-2132] survey_service: Incoming Request: GET /static/style.css from IP: 127.0.0.1
+[2026-11-26 17:42:42] [INFO] [Thread-16560] survey_service: Incoming Request: GET /favicon.ico from IP: 127.0.0.1
+[2026-11-26 17:42:43] [INFO] [Thread-19032] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:43] [INFO] [Thread-19032] survey_service: Processing submission - Proposed ID: r005, Rating: 'Good', Customer: 'Ahmad Razak (Kuala Lumpur)'
+[2026-11-26 17:42:43] [INFO] [Thread-19032] survey_service: SUCCESSFUL SUBMISSION: Saved r005 with rating 'Good' to SQLite database at 2026-11-26 09:42:43.
+[2026-11-26 17:42:44] [INFO] [Thread-20284] survey_service: Incoming Request: GET /admin from IP: 127.0.0.1
+[2026-11-26 17:42:44] [INFO] [Thread-20284] survey_service: Admin / Staff review accessed. Total records retrieved: 5
+[2026-11-26 17:42:44] [INFO] [Thread-1860] survey_service: Incoming Request: GET /static/style.css from IP: 127.0.0.1
+[2026-11-26 17:42:44] [INFO] [Thread-10672] survey_service: Incoming Request: GET /favicon.ico from IP: 127.0.0.1
+[2026-11-26 17:42:45] [INFO] [Thread-6744] survey_service: Incoming Request: GET /admin from IP: 127.0.0.1
+[2026-11-26 17:42:45] [INFO] [Thread-6744] survey_service: Support Desk Lookup for Response ID: 'r001' - Found: True
+[2026-11-26 17:42:45] [INFO] [Thread-20012] survey_service: Incoming Request: GET /static/style.css from IP: 127.0.0.1
+[2026-11-26 17:42:46] [INFO] [Thread-13372] survey_service: Incoming Request: GET /favicon.ico from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: GET /api/health from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r006, Rating: 'Good', Customer: 'Ahmad Razak'
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: SUCCESSFUL SUBMISSION: Saved r006 with rating 'Good' to SQLite database at 2026-11-26 09:42:47.
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r007, Rating: 'OK', Customer: 'Siti Nurhaliza'
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: SUCCESSFUL SUBMISSION: Saved r007 with rating 'OK' to SQLite database at 2026-11-26 09:42:47.
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r008, Rating: 'Poor', Customer: 'Tan Wei Loon'
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: SUCCESSFUL SUBMISSION: Saved r008 with rating 'Poor' to SQLite database at 2026-11-26 09:42:47.
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r009, Rating: 'Good', Customer: 'Priya Nair'
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: SUCCESSFUL SUBMISSION: Saved r009 with rating 'Good' to SQLite database at 2026-11-26 09:42:47.
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r010, Rating: 'Gd', Customer: 'Hacker / Typpo'
+[2026-11-26 17:42:47] [WARNING] [Thread-13912] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Gd' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Hacker / Typpo'), ('customer_email', 'bad@test.com'), ('rating', 'Gd'), ('comments', 'Abbreviation')])
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r010, Rating: '5', Customer: 'Invalid Input'
+[2026-11-26 17:42:47] [WARNING] [Thread-13912] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating '5' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Invalid Input'), ('customer_email', 'five@test.com'), ('rating', '5'), ('comments', 'Numeric rating')])
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:42:47] [INFO] [Thread-13912] survey_service: Processing submission - Proposed ID: r010, Rating: 'Excellent', Customer: 'Out of Range'
+[2026-11-26 17:42:47] [WARNING] [Thread-13912] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Excellent' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Out of Range'), ('customer_email', 'best@test.com'), ('rating', 'Excellent'), ('comments', 'Not in schema')])
+[2026-11-26 17:44:32] [INFO] [Thread-13276] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-26 17:44:32] [INFO] [Thread-13276] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:44:32] [INFO] [Thread-13276] survey_service: Processing submission - Proposed ID: r010, Rating: 'Gd', Customer: 'Test Account (Invalid)'
+[2026-11-26 17:44:32] [WARNING] [Thread-13276] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Gd' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Test Account (Invalid)'), ('customer_email', 'test@error.com'), ('rating', 'Gd'), ('comments', 'Testing invalid abbreviation input')])
+[2026-11-26 17:44:34] [INFO] [Thread-13276] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-26 17:44:34] [INFO] [Thread-13276] survey_service: Processing submission - Proposed ID: r010, Rating: 'Good', Customer: 'Siti Nurhaliza (Kuala Lumpur)'
+[2026-11-26 17:44:34] [INFO] [Thread-13276] survey_service: SUCCESSFUL SUBMISSION: Saved r010 with rating 'Good' to SQLite database at 2026-11-26 09:44:34.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: GET /api/health from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r011, Rating: 'Good', Customer: 'Ahmad Razak'
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: SUCCESSFUL SUBMISSION: Saved r011 with rating 'Good' to SQLite database at 2026-11-27 01:55:21.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r012, Rating: 'OK', Customer: 'Siti Nurhaliza'
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: SUCCESSFUL SUBMISSION: Saved r012 with rating 'OK' to SQLite database at 2026-11-27 01:55:21.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r013, Rating: 'Poor', Customer: 'Tan Wei Loon'
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: SUCCESSFUL SUBMISSION: Saved r013 with rating 'Poor' to SQLite database at 2026-11-27 01:55:21.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r014, Rating: 'Good', Customer: 'Priya Nair'
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: SUCCESSFUL SUBMISSION: Saved r014 with rating 'Good' to SQLite database at 2026-11-27 01:55:21.
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r015, Rating: 'Gd', Customer: 'Hacker / Typpo'
+[2026-11-27 09:55:21] [WARNING] [Thread-23088] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Gd' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Hacker / Typpo'), ('customer_email', 'bad@test.com'), ('rating', 'Gd'), ('comments', 'Abbreviation')])
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r015, Rating: '5', Customer: 'Invalid Input'
+[2026-11-27 09:55:21] [WARNING] [Thread-23088] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating '5' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Invalid Input'), ('customer_email', 'five@test.com'), ('rating', '5'), ('comments', 'Numeric rating')])
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:55:21] [INFO] [Thread-23088] survey_service: Processing submission - Proposed ID: r015, Rating: 'Excellent', Customer: 'Out of Range'
+[2026-11-27 09:55:21] [WARNING] [Thread-23088] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Excellent' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Out of Range'), ('customer_email', 'best@test.com'), ('rating', 'Excellent'), ('comments', 'Not in schema')])
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: GET /api/health from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r015, Rating: 'Good', Customer: 'Ahmad Razak'
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: SUCCESSFUL SUBMISSION: Saved r015 with rating 'Good' to SQLite database at 2026-11-27 01:56:44.
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r016, Rating: 'OK', Customer: 'Siti Nurhaliza'
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: SUCCESSFUL SUBMISSION: Saved r016 with rating 'OK' to SQLite database at 2026-11-27 01:56:44.
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r017, Rating: 'Poor', Customer: 'Tan Wei Loon'
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: SUCCESSFUL SUBMISSION: Saved r017 with rating 'Poor' to SQLite database at 2026-11-27 01:56:44.
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r018, Rating: 'Good', Customer: 'Priya Nair'
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: SUCCESSFUL SUBMISSION: Saved r018 with rating 'Good' to SQLite database at 2026-11-27 01:56:44.
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r019, Rating: 'Gd', Customer: 'Hacker / Typpo'
+[2026-11-27 09:56:44] [WARNING] [Thread-19792] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Gd' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Hacker / Typpo'), ('customer_email', 'bad@test.com'), ('rating', 'Gd'), ('comments', 'Abbreviation')])
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r019, Rating: '5', Customer: 'Invalid Input'
+[2026-11-27 09:56:44] [WARNING] [Thread-19792] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating '5' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Invalid Input'), ('customer_email', 'five@test.com'), ('rating', '5'), ('comments', 'Numeric rating')])
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: POST /submit from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Processing submission - Proposed ID: r019, Rating: 'Excellent', Customer: 'Out of Range'
+[2026-11-27 09:56:44] [WARNING] [Thread-19792] survey_service: REJECTED SUBMISSION: Validation Rejected: Rating 'Excellent' is invalid. Allowed ratings are only: Good, OK, Poor. | Request data: ImmutableMultiDict([('customer_name', 'Out of Range'), ('customer_email', 'best@test.com'), ('rating', 'Excellent'), ('comments', 'Not in schema')])
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: GET /admin from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Support Desk Lookup for Response ID: 'r001' - Found: True
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: Incoming Request: GET /export from IP: 127.0.0.1
+[2026-11-27 09:56:44] [INFO] [Thread-19792] survey_service: CSV Export executed successfully: C:\Users\harba\Downloads\cloud computing grp project\survey_app\exports\survey_export_daily.csv
+[2026-11-27 10:31:46] [INFO] [Thread-11452] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-27 10:31:46] [INFO] [Thread-11452] survey_service: Starting Company A Survey Service on http://127.0.0.1:5000 ...
+[2026-11-27 10:31:47] [INFO] [Thread-8668] survey_service: Incoming Request: GET /api/health from IP: 127.0.0.1
+[2026-11-27 10:31:49] [INFO] [Thread-24368] survey_service: Survey service initialized. SQLite database connected.
+[2026-11-27 10:31:49] [INFO] [Thread-24368] survey_service: Starting Company A Survey Service on http://127.0.0.1:5000 ...
+[2026-11-27 10:31:51] [INFO] [Thread-6376] survey_service: Incoming Request: GET /admin from IP: 127.0.0.1
+[2026-11-27 10:31:51] [INFO] [Thread-6376] survey_service: Admin / Staff review accessed. Total records retrieved: 18

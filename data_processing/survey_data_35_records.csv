@@ -1,0 +1,39 @@
+response_id,rating,customer_name,submitted_at
+r001,Good,Ahmad Razak,2026-11-20 09:12:00
+r002,Poor,Tan Wei Loon,2026-11-20 09:15:22
+r003,Good,Siti Nurhaliza,2026-11-20 09:18:45
+r004,OK,Priya Nair,2026-11-20 09:22:10
+r005,OK,Lee Chong Wei,2026-11-20 09:30:15
+r006,Good,Fatimah Zahra,2026-11-20 09:35:40
+r007,Poor,Rajesh Kumar,2026-11-20 09:41:05
+r008,Good,Wong Mei Ling,2026-11-20 09:45:30
+r009,OK,Mohd Haziq,2026-11-20 09:50:12
+r007,Poor,Rajesh Kumar,2026-11-20 09:52:00
+r010,Good,Nurul Izzah,2026-11-20 09:55:18
+r011,Gd,Anonymous,2026-11-20 09:58:00
+r012,Good,Kavita Devi,2026-11-20 10:02:11
+r013,Poor,Chong Kah Kiat,2026-11-20 10:05:44
+r014,Good,Azlan Shah,2026-11-20 10:10:20
+r014,Good,Azlan Shah,2026-11-20 10:12:00
+r015,OK,Zainab Ali,2026-11-20 10:15:33
+r016,Good,Lim Guan Eng,2026-11-20 10:19:50
+r017,Poor,Arun Krishnan,2026-11-20 10:25:12
+r018,Good,Faridah Osman,2026-11-20 10:30:45
+r019,5,Test Account,2026-11-20 10:33:00
+r020,OK,Cheah Soon Kit,2026-11-20 10:38:22
+r021,Good,Rosmah Mansor,2026-11-20 10:42:15
+r022,OK,Devi Govind,2026-11-20 10:47:05
+r022,OK,Devi Govind,2026-11-20 10:48:30
+r023,Good,Haris Ibrahim,2026-11-20 10:52:19
+r024,Poor,Ng Ee Phing,2026-11-20 10:58:40
+r025,Good,Saloma Ismail,2026-11-20 11:03:14
+r026,OK,Suresh Rao,2026-11-20 11:09:25
+r027,Excellent,Overjoyed User,2026-11-20 11:14:00
+r028,Good,Teoh Beng Hock,2026-11-20 11:18:50
+r029,Poor,Aminah Yusof,2026-11-20 11:24:10
+r030,Good,Muthu Samy,2026-11-20 11:30:05
+r031,OK,Chan Peng Soon,2026-11-20 11:35:40
+r032,Good,Aisyah Rahman,2026-11-20 11:40:12
+r033,NA,Corrupted Client,2026-11-20 11:43:00
+r034,Good,David Arumugam,2026-11-20 11:47:33
+r035,Good,Sharifah Aini,2026-11-20 11:52:00
